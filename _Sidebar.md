@@ -10,7 +10,6 @@
 ## 🤝 Rules
 - [코딩 컨벤션](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/코딩-컨벤션)
 ## 📚 Documents
-- [Auto reviewer](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Auto-reviewer)
 - [husky](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/husky)
 - [deploy](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Deploy)
 - [프로젝트 설정](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/프로젝트-설정)
