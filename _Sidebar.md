@@ -4,7 +4,7 @@
 - [기술 선정 이유](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 - [Feature list](https://www.notion.so/Feature-List-a83e675901df442a808a6d5b1b4368c7)
 - [화면 명세서]
-- [프로젝트 구동 방법](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EB%8F%99-%EB%B0%A9%EB%B2%95)
+- [프로젝트 구동 방법](https://github.com/elicesw2-project2/circuit/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EB%8F%99-%EB%B0%A9%EB%B2%95)
 - [기술 특장점](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
 - [주요 기능 소개](https://github.com/elicesw2-project2/circuit/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
 ## 🤝 Rules
